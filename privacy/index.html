@@ -26,10 +26,10 @@
   </header>
   <main class="doc">
 <h1>Privacy Policy: Universal Docs</h1>
-<p class="date">Last updated: 27 November 2026, app version 3.1.1</p>
+<p class="date">Last updated: 30 November 2026, app version 3.6.3</p>
 
 <p>Universal Docs is an Android app by <strong>Zarfsoft</strong> for reading and editing PDFs, documents, spreadsheets and
-presentations, filling and creating PDF forms, scanning QR codes, making scanned PDFs searchable (English text),
+presentations, filling and creating PDF forms, scanning paper pages and QR codes, making scanned PDFs searchable,
 writing notes, recording audio, and opening many other common formats such as text, e-books, pictures, archives and emails.
 This page explains what the app does with your information.</p>
 
@@ -72,6 +72,15 @@ available inside the app.</p>
 Camera pictures are analysed on the phone to read the code. They are not uploaded and not kept. QR codes are only read, never opened without your tap, and the app warns about
 suspicious links. If you say no, everything else in the app still works.</p>
 
+<h2>Page Scanner</h2>
+<p>The Page Scanner is Google’s document scanner, provided by <strong>Google Play services</strong> on your phone. Google Play services
+downloads it once, the first time you use it, and then runs it on the phone: it finds the page, straightens and cleans it, and hands the
+pictures back to Universal Docs. Your pages are not uploaded. As Google describes for its ML Kit features, Google Play services sends Google
+anonymous diagnostics and usage information about the scanner (such as the device model, app and feature version, how long it took, and
+error codes), encrypted in transit; it does not include your pictures or their text, and Google says it does not pass this data to third parties.
+This is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The camera screen inside the scanner belongs to
+Google Play services, so Universal Docs does not ask for the camera to scan pages.</p>
+
 <h2>Microphone</h2>
 <p>The app asks for the microphone only when you tap Record in the recorder, and explains why first. Recordings are saved on the phone,
 can be played back and shared by you, and are never uploaded. Recording continues with the screen off or another app open: a notification
@@ -80,7 +89,7 @@ when you start recording; if you say no, recording still works and you stop it i
 the rest of the app still works.</p>
 
 <h2>Text recognition (OCR)</h2>
-<p>When you use Make searchable on a scanned PDF, English text is recognised <strong>on the phone</strong> by an engine
+<p>When you use Make searchable or recognise text in a scan, the text (English, Spanish, French, Portuguese, German, Indonesian, Malay, Filipino or Afrikaans) is recognised <strong>on the phone</strong> by an engine
 bundled inside the app. The page image and the recognised text are not sent anywhere. The recognised text is saved only
 in the file you choose to save or share.</p>
 
@@ -104,7 +113,7 @@ it opens (such as PDF, Word, Excel, PowerPoint, e-books and archives) and lists 
 move and delete files you choose. The list of files is kept only in the app’s private storage, to show your documents quickly; file contents
 and the list never leave your phone, because the app has no Internet access. You can turn this off at any time in Android settings, and the
 app keeps working with the files and folders you pick.
-It asks for no contacts or location permission, and does not request Internet access. It asks for the camera (scanning), the microphone (recording) and
+It asks for no contacts or location permission, and does not request Internet access. It asks for the camera (QR Scanner), the microphone (recording) and
 notifications (the recording notification), each only when you use that feature. It also declares Android's foreground service permission
 for the microphone, so a recording you started can continue in the background, Google Play's billing permission, so purchases can go
 through Google Play, and “view network connections” (added by Google Play's billing library), which only shows whether the phone is online
@@ -115,8 +124,9 @@ and cannot send anything. When you save, the app writes only to the file or fold
 original unless you choose “Replace the original”. Please only edit documents you own or have permission to change.</p>
 
 <h2>Data collection and sharing</h2>
-<p>Universal Docs collects <strong>no</strong> personal data and shares <strong>no</strong> data with anyone, including
-third parties. The app contains no advertising, analytics or tracking SDKs. It includes Google Play's Billing Library and in-app update
+<p>Universal Docs itself collects <strong>no</strong> personal data and shares <strong>no</strong> data with anyone, including
+third parties. The app contains no advertising, analytics or tracking SDKs. The one exception is the Page Scanner described above:
+when you use it, Google Play services sends Google anonymous diagnostics and usage information about it, never your pages. It includes Google Play's Billing Library and in-app update
 library, which only talk to the Google Play Store app on your phone to handle purchases and updates. The bundled open-source libraries
 run locally and have no network access.</p>
 
